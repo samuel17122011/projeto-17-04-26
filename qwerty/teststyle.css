@@ -1,0 +1,23 @@
+#paragrafo{
+    color: red;
+    font-size: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    /* word-spacing: 60px;
+    letter-spacing: 100px; */
+    text-align: justify;
+    text-decoration: underline;
+
+}
+
+h1{
+    font-weight: lighter;
+}
+
+a{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 200px;
+    text-decoration: none;
+}
